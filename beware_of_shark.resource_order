@@ -1,0 +1,27 @@
+{
+  "FolderOrderSettings":[
+    {"name":"objects","order":2,"path":"folders/objects.yy",},
+    {"name":"sprite","order":1,"path":"folders/sprite.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"coral","order":10,"path":"objects/coral/coral.yy",},
+    {"name":"obj_tiles_2","order":5,"path":"objects/obj_tiles_2/obj_tiles_2.yy",},
+    {"name":"obj_tiles_3","order":6,"path":"objects/obj_tiles_3/obj_tiles_3.yy",},
+    {"name":"oflag","order":1,"path":"objects/oflag/oflag.yy",},
+    {"name":"oplatformer","order":2,"path":"objects/oplatformer/oplatformer.yy",},
+    {"name":"oshark1","order":7,"path":"objects/oshark1/oshark1.yy",},
+    {"name":"oshark2","order":8,"path":"objects/oshark2/oshark2.yy",},
+    {"name":"oshark3","order":9,"path":"objects/oshark3/oshark3.yy",},
+    {"name":"oSolid","order":4,"path":"objects/oSolid/oSolid.yy",},
+    {"name":"ospikes","order":3,"path":"objects/ospikes/ospikes.yy",},
+    {"name":"sflag","order":1,"path":"sprites/sflag/sflag.yy",},
+    {"name":"splatformer","order":2,"path":"sprites/splatformer/splatformer.yy",},
+    {"name":"splayer","order":5,"path":"sprites/splayer/splayer.yy",},
+    {"name":"Sprite8","order":14,"path":"sprites/Sprite8/Sprite8.yy",},
+    {"name":"Sprite9","order":15,"path":"sprites/Sprite9/Sprite9.yy",},
+    {"name":"sshark1","order":11,"path":"sprites/sshark1/sshark1.yy",},
+    {"name":"sshark2","order":12,"path":"sprites/sshark2/sshark2.yy",},
+    {"name":"sshark3","order":13,"path":"sprites/sshark3/sshark3.yy",},
+    {"name":"sspikes","order":3,"path":"sprites/sspikes/sspikes.yy",},
+  ],
+}
